@@ -1,0 +1,35 @@
+running develop
+running egg_info
+creating a_star_map_publisher.egg-info
+writing a_star_map_publisher.egg-info/PKG-INFO
+writing dependency_links to a_star_map_publisher.egg-info/dependency_links.txt
+writing entry points to a_star_map_publisher.egg-info/entry_points.txt
+writing requirements to a_star_map_publisher.egg-info/requires.txt
+writing top-level names to a_star_map_publisher.egg-info/top_level.txt
+writing manifest file 'a_star_map_publisher.egg-info/SOURCES.txt'
+reading manifest file 'a_star_map_publisher.egg-info/SOURCES.txt'
+writing manifest file 'a_star_map_publisher.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/python3.8/site-packages/site.py
+Creating /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/python3.8/site-packages/a-star-map-publisher.egg-link (link to .)
+Installing a_star_node script to /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/a_star_map_publisher
+Installing cmd_vel_to_encoders_node script to /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/a_star_map_publisher
+Installing frame_publisher script to /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/a_star_map_publisher
+Installing localisation script to /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/a_star_map_publisher
+Installing map_publisher script to /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/a_star_map_publisher
+Installing path_follower_node script to /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/a_star_map_publisher
+Installing point_stabilisation_control script to /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/a_star_map_publisher
+Installing puzzlebot_kinematic_model script to /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/a_star_map_publisher
+
+Installed /home/puzzlebot/ros2_wsresc/build/a_star_map_publisher
+running symlink_data
+creating /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/ament_index
+creating /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/ament_index/resource_index
+creating /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/ament_index/resource_index/packages
+symbolically linking /home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/resource/a_star_map_publisher -> /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/ament_index/resource_index/packages
+symbolically linking /home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/package.xml -> /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher
+creating /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/launch
+symbolically linking /home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/launch/full_sim_launch.py -> /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/launch
+creating /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/maps
+symbolically linking /home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/maps/mapa_slam.pgm -> /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/maps
+symbolically linking /home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/maps/mapa_slam.yaml -> /home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/maps

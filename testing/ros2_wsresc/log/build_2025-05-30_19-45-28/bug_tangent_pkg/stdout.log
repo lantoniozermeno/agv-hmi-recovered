@@ -1,0 +1,41 @@
+running egg_info
+creating ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info
+writing ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/requires.txt
+writing top-level names to ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/top_level.txt
+writing manifest file '../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/SOURCES.txt'
+reading manifest file '../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build
+creating /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib
+creating /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg
+copying bug_tangent_pkg/bug_tangent_node.py -> /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg
+copying bug_tangent_pkg/lidar_node.py -> /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg
+copying bug_tangent_pkg/__init__.py -> /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg
+running install
+running install_lib
+creating /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg
+copying /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg/bug_tangent_node.py -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg
+copying /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg/lidar_node.py -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg
+copying /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg/__init__.py -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg
+byte-compiling /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg/bug_tangent_node.py to bug_tangent_node.cpython-312.pyc
+byte-compiling /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg/lidar_node.py to lidar_node.cpython-312.pyc
+byte-compiling /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/ament_index
+creating /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/ament_index/resource_index
+creating /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/ament_index/resource_index/packages
+copying resource/bug_tangent_pkg -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/bug_tangent_pkg
+creating /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/bug_tangent_pkg/launch
+copying launch/bug_tangent_launch.py -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/bug_tangent_pkg/launch
+running install_egg_info
+Copying ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info to /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg-0.0.0-py3.12.egg-info
+running install_scripts
+Installing bug_tangent_node script to /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/bug_tangent_pkg
+Installing lidar_node script to /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/bug_tangent_pkg
+writing list of installed files to '/home/rodrigo/ros2_ws/build/bug_tangent_pkg/install.log'

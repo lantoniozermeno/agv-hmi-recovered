@@ -1,0 +1,30 @@
+[0.460s] Invoking command in '/home/rodrigo/ros2_ws/build/puzzlebot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rodrigo/ros2_ws/install/puzzlebot_align_pkg:/home/rodrigo/ros2_ws/install/bug_tangent_pkg:/home/rodrigo/ros2_ws/install/a_star_map_publisher:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/rodrigo/ros2_ws/build/puzzlebot_sim -- -j20 -l20
+[0.497s] Invoked command in '/home/rodrigo/ros2_ws/build/puzzlebot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rodrigo/ros2_ws/install/puzzlebot_align_pkg:/home/rodrigo/ros2_ws/install/bug_tangent_pkg:/home/rodrigo/ros2_ws/install/a_star_map_publisher:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/rodrigo/ros2_ws/build/puzzlebot_sim -- -j20 -l20
+[0.507s] Invoking command in '/home/rodrigo/ros2_ws/build/puzzlebot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rodrigo/ros2_ws/install/puzzlebot_align_pkg:/home/rodrigo/ros2_ws/install/bug_tangent_pkg:/home/rodrigo/ros2_ws/install/a_star_map_publisher:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/rodrigo/ros2_ws/build/puzzlebot_sim
+[0.513s] -- Install configuration: ""
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/urdf/puzzlebot_jetson_lidar.urdf
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes/MCR2_puzzlebot_base.stl
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes/MCR2_wheel.stl
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes/Puzzlebot_Caster_Wheel.stl
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes/Puzzlebot_Jetson_Lidar_Edition_Base.stl
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes/MCR2_caster_wheel.stl
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes/MCR2_puzzlebot_jetson_base.stl
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes/Puzzlebot_Wheel.stl
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes/MCR2_puzzlebot_jetson_lidar_base.stl
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/ament_index/resource_index/package_run_dependencies/puzzlebot_sim
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/ament_index/resource_index/parent_prefix_path/puzzlebot_sim
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/environment/ament_prefix_path.sh
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/environment/ament_prefix_path.dsv
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/environment/path.sh
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/environment/path.dsv
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/local_setup.bash
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/local_setup.sh
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/local_setup.zsh
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/local_setup.dsv
+[0.513s] -- Installing: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/package.dsv
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/ament_index/resource_index/packages/puzzlebot_sim
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/cmake/puzzlebot_simConfig.cmake
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/cmake/puzzlebot_simConfig-version.cmake
+[0.513s] -- Up-to-date: /home/rodrigo/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/package.xml
+[0.514s] Invoked command in '/home/rodrigo/ros2_ws/build/puzzlebot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rodrigo/ros2_ws/install/puzzlebot_align_pkg:/home/rodrigo/ros2_ws/install/bug_tangent_pkg:/home/rodrigo/ros2_ws/install/a_star_map_publisher:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/rodrigo/ros2_ws/build/puzzlebot_sim

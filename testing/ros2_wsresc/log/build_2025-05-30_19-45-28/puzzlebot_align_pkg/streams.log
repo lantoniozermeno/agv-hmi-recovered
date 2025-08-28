@@ -1,0 +1,41 @@
+[0.848s] Invoking command in '/home/rodrigo/ros2_ws/src/puzzlebot_align_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/puzzlebot_align_pkg build --build-base /home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/build install --record /home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/install.log --single-version-externally-managed install_data
+[1.020s] running egg_info
+[1.021s] creating ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info
+[1.031s] writing ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/PKG-INFO
+[1.032s] writing dependency_links to ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/dependency_links.txt
+[1.032s] writing entry points to ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/entry_points.txt
+[1.032s] writing requirements to ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/requires.txt
+[1.032s] writing top-level names to ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/top_level.txt
+[1.032s] writing manifest file '../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/SOURCES.txt'
+[1.055s] reading manifest file '../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/SOURCES.txt'
+[1.055s] writing manifest file '../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/SOURCES.txt'
+[1.055s] running build
+[1.055s] running build_py
+[1.055s] creating /home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/build
+[1.055s] creating /home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/build/lib
+[1.055s] creating /home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/build/lib/puzzlebot_align_pkg
+[1.055s] copying puzzlebot_align_pkg/align_node.py -> /home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/build/lib/puzzlebot_align_pkg
+[1.055s] copying puzzlebot_align_pkg/__init__.py -> /home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/build/lib/puzzlebot_align_pkg
+[1.055s] running install
+[1.059s] running install_lib
+[1.070s] creating /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages/puzzlebot_align_pkg
+[1.070s] copying /home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/build/lib/puzzlebot_align_pkg/align_node.py -> /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages/puzzlebot_align_pkg
+[1.070s] copying /home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/build/lib/puzzlebot_align_pkg/__init__.py -> /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages/puzzlebot_align_pkg
+[1.070s] byte-compiling /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages/puzzlebot_align_pkg/align_node.py to align_node.cpython-312.pyc
+[1.071s] byte-compiling /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages/puzzlebot_align_pkg/__init__.py to __init__.cpython-312.pyc
+[1.071s] running install_data
+[1.071s] creating /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/share/ament_index
+[1.071s] creating /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/share/ament_index/resource_index
+[1.071s] creating /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/share/ament_index/resource_index/packages
+[1.072s] copying resource/puzzlebot_align_pkg -> /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/share/ament_index/resource_index/packages
+[1.072s] copying package.xml -> /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg
+[1.072s] creating /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/launch
+[1.072s] copying launch/align_launch.py -> /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/launch
+[1.072s] creating /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/config
+[1.072s] copying config/params.yaml -> /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/config
+[1.072s] running install_egg_info
+[1.083s] Copying ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info to /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages/puzzlebot_align_pkg-0.0.0-py3.12.egg-info
+[1.084s] running install_scripts
+[1.163s] Installing align_node script to /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/puzzlebot_align_pkg
+[1.163s] writing list of installed files to '/home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/install.log'
+[1.185s] Invoked command in '/home/rodrigo/ros2_ws/src/puzzlebot_align_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/puzzlebot_align_pkg build --build-base /home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/build install --record /home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/install.log --single-version-externally-managed install_data

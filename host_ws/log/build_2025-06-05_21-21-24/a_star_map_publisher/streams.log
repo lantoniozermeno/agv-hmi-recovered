@@ -1,0 +1,80 @@
+[0.563s] Invoking command in '/home/luis/act8vo/Pruebas/computer_ws/src/a_star_map': PYTHONPATH=/home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/prefix_override:/home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/a_star_map_publisher build --build-base /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build install --record /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/install.log --single-version-externally-managed install_data
+[0.707s] running egg_info
+[0.707s] creating ../../build/a_star_map_publisher/a_star_map_publisher.egg-info
+[0.708s] writing ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/PKG-INFO
+[0.708s] writing dependency_links to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/dependency_links.txt
+[0.708s] writing entry points to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/entry_points.txt
+[0.708s] writing requirements to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/requires.txt
+[0.708s] writing top-level names to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/top_level.txt
+[0.708s] writing manifest file '../../build/a_star_map_publisher/a_star_map_publisher.egg-info/SOURCES.txt'
+[0.708s] reading manifest file '../../build/a_star_map_publisher/a_star_map_publisher.egg-info/SOURCES.txt'
+[0.709s] writing manifest file '../../build/a_star_map_publisher/a_star_map_publisher.egg-info/SOURCES.txt'
+[0.709s] running build
+[0.709s] running build_py
+[0.709s] creating /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build
+[0.710s] creating /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib
+[0.710s] creating /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.710s] copying a_star_map_publisher/map_publisher.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.710s] copying a_star_map_publisher/cmd_vel_to_encoders_node.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.710s] copying a_star_map_publisher/a_star_node.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.710s] copying a_star_map_publisher/joint_state_pub.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.710s] copying a_star_map_publisher/frame_publisher_node.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.710s] copying a_star_map_publisher/simple_robot_simulator.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.710s] copying a_star_map_publisher/a_star_planner.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.710s] copying a_star_map_publisher/path_follower_node.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.710s] copying a_star_map_publisher/puzzlebot_sim.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.710s] copying a_star_map_publisher/localisation.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.711s] copying a_star_map_publisher/__init__.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.711s] copying a_star_map_publisher/point_stabilisation_control.py -> /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[0.711s] running install
+[0.711s] running install_lib
+[0.711s] creating /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.711s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/map_publisher.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.711s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/cmd_vel_to_encoders_node.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.711s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/a_star_node.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.711s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/joint_state_pub.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.711s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/frame_publisher_node.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.711s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/simple_robot_simulator.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.711s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/a_star_planner.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.712s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/path_follower_node.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.712s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/puzzlebot_sim.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.712s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/localisation.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.712s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/__init__.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.712s] copying /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/point_stabilisation_control.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher
+[0.712s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/map_publisher.py to map_publisher.cpython-310.pyc
+[0.712s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/cmd_vel_to_encoders_node.py to cmd_vel_to_encoders_node.cpython-310.pyc
+[0.713s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/a_star_node.py to a_star_node.cpython-310.pyc
+[0.714s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/joint_state_pub.py to joint_state_pub.cpython-310.pyc
+[0.714s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/frame_publisher_node.py to frame_publisher_node.cpython-310.pyc
+[0.715s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/simple_robot_simulator.py to simple_robot_simulator.cpython-310.pyc
+[0.715s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/a_star_planner.py to a_star_planner.cpython-310.pyc
+[0.716s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/path_follower_node.py to path_follower_node.cpython-310.pyc
+[0.717s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/puzzlebot_sim.py to puzzlebot_sim.cpython-310.pyc
+[0.717s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/localisation.py to localisation.cpython-310.pyc
+[0.718s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/__init__.py to __init__.cpython-310.pyc
+[0.718s] byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher/point_stabilisation_control.py to point_stabilisation_control.cpython-310.pyc
+[0.718s] running install_data
+[0.718s] creating /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/ament_index
+[0.718s] creating /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/ament_index/resource_index
+[0.718s] creating /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/ament_index/resource_index/packages
+[0.718s] copying resource/a_star_map_publisher -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/ament_index/resource_index/packages
+[0.719s] copying package.xml -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/a_star_map_publisher
+[0.719s] creating /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/a_star_map_publisher/launch
+[0.719s] copying launch/full_sim_launch.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/a_star_map_publisher/launch
+[0.719s] copying launch/computer_navigation_launch.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/a_star_map_publisher/launch
+[0.719s] creating /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/a_star_map_publisher/maps
+[0.719s] copying maps/mapa_slam.yaml -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/a_star_map_publisher/maps
+[0.719s] copying maps/mapa_slam.pgm -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/a_star_map_publisher/maps
+[0.719s] running install_egg_info
+[0.720s] Copying ../../build/a_star_map_publisher/a_star_map_publisher.egg-info to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher-0.0.0-py3.10.egg-info
+[0.720s] running install_scripts
+[0.733s] Installing a_star_node script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.733s] Installing cmd_vel_to_encoders_node script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.733s] Installing frame_publisher script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.733s] Installing localisation script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.733s] Installing map_publisher script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.733s] Installing path_follower_node script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.733s] Installing point_stabilisation_control script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.733s] Installing puzzlebot_kinematic_model script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.733s] writing list of installed files to '/home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/install.log'
+[0.752s] Invoked command in '/home/luis/act8vo/Pruebas/computer_ws/src/a_star_map' returned '0': PYTHONPATH=/home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/prefix_override:/home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/a_star_map_publisher build --build-base /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build install --record /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/install.log --single-version-externally-managed install_data

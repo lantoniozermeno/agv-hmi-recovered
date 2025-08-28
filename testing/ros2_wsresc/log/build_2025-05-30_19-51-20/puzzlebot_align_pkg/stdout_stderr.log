@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/requires.txt
+writing top-level names to ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/top_level.txt
+reading manifest file '../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying launch/align_launch.py -> /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/launch
+running install_egg_info
+removing '/home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages/puzzlebot_align_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/puzzlebot_align_pkg/puzzlebot_align_pkg.egg-info to /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages/puzzlebot_align_pkg-0.0.0-py3.12.egg-info
+running install_scripts
+Installing align_node script to /home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/puzzlebot_align_pkg
+writing list of installed files to '/home/rodrigo/ros2_ws/build/puzzlebot_align_pkg/install.log'

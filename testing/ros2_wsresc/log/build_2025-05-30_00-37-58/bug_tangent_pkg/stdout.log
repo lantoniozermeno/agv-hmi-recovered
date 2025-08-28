@@ -1,0 +1,26 @@
+running develop
+running egg_info
+creating bug_tangent_pkg.egg-info
+writing bug_tangent_pkg.egg-info/PKG-INFO
+writing dependency_links to bug_tangent_pkg.egg-info/dependency_links.txt
+writing entry points to bug_tangent_pkg.egg-info/entry_points.txt
+writing requirements to bug_tangent_pkg.egg-info/requires.txt
+writing top-level names to bug_tangent_pkg.egg-info/top_level.txt
+writing manifest file 'bug_tangent_pkg.egg-info/SOURCES.txt'
+reading manifest file 'bug_tangent_pkg.egg-info/SOURCES.txt'
+writing manifest file 'bug_tangent_pkg.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/python3.8/site-packages/site.py
+Creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/python3.8/site-packages/bug-tangent-pkg.egg-link (link to .)
+Installing bug_tangent_node script to /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/bug_tangent_pkg
+Installing lidar_node script to /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/bug_tangent_pkg
+
+Installed /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg
+running symlink_data
+creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/ament_index
+creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/ament_index/resource_index
+creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/ament_index/resource_index/packages
+symbolically linking /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/resource/bug_tangent_pkg -> /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/ament_index/resource_index/packages
+symbolically linking /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/package.xml -> /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg
+creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/launch
+symbolically linking /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/launch/bug_tangent_launch.py -> /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/launch

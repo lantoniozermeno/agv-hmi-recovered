@@ -1,0 +1,11 @@
+# puzzlebot_align_pkg/config/params.yaml
+puzzlebot_aligner:
+  ros__parameters:
+    use_image_file: false      
+    image_path: "src/puzzlebot_align_pkg/images/trailer_example.png" 
+    use_webcam: true            
+
+    target_width_pixels: 300       # Ancho en píxeles que debería tener el tráiler cuando el robot esté correctamente alineado en distancia.
+    target_center_x_pixels: 320    # Posición X en píxeles del centro de la imagen (ej: para una imagen de 640x480, el centro es 320).
+    distance_per_pixel_x: 0.001    # Constante de ganancia para la velocidad lineal en función del error de ancho. Ajustar.
+    angular_speed_per_pixel_offset: 0.005 # Constante de ganancia para la velocidad angular en función del error de centrado X. Ajustar.

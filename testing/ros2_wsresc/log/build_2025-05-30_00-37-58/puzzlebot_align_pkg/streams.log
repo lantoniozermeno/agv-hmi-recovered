@@ -1,0 +1,29 @@
+[4.785s] Invoking command in '/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg': PYTHONPATH=/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/prefix_override:/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/build --no-deps symlink_data
+[6.136s] running develop
+[7.062s] running egg_info
+[7.063s] creating puzzlebot_align_pkg.egg-info
+[7.064s] writing puzzlebot_align_pkg.egg-info/PKG-INFO
+[7.066s] writing dependency_links to puzzlebot_align_pkg.egg-info/dependency_links.txt
+[7.066s] writing entry points to puzzlebot_align_pkg.egg-info/entry_points.txt
+[7.068s] writing requirements to puzzlebot_align_pkg.egg-info/requires.txt
+[7.069s] writing top-level names to puzzlebot_align_pkg.egg-info/top_level.txt
+[7.069s] writing manifest file 'puzzlebot_align_pkg.egg-info/SOURCES.txt'
+[7.224s] reading manifest file 'puzzlebot_align_pkg.egg-info/SOURCES.txt'
+[7.227s] writing manifest file 'puzzlebot_align_pkg.egg-info/SOURCES.txt'
+[7.445s] running build_ext
+[7.449s] Creating /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/lib/python3.8/site-packages/site.py
+[7.456s] Creating /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/lib/python3.8/site-packages/puzzlebot-align-pkg.egg-link (link to .)
+[7.460s] Installing align_node script to /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/lib/puzzlebot_align_pkg
+[7.463s] 
+[7.464s] Installed /home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg
+[7.465s] running symlink_data
+[7.468s] creating /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/ament_index
+[7.469s] creating /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/ament_index/resource_index
+[7.469s] creating /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/ament_index/resource_index/packages
+[7.471s] symbolically linking /home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/resource/puzzlebot_align_pkg -> /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/ament_index/resource_index/packages
+[7.472s] symbolically linking /home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/package.xml -> /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg
+[7.473s] creating /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/launch
+[7.474s] symbolically linking /home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/launch/align_launch.py -> /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/launch
+[7.474s] creating /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/config
+[7.476s] symbolically linking /home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/config/params.yaml -> /home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/config
+[7.615s] Invoked command in '/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg' returned '0': PYTHONPATH=/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/prefix_override:/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/build --no-deps symlink_data

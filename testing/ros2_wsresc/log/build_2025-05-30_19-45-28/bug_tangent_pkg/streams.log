@@ -1,0 +1,43 @@
+[0.846s] Invoking command in '/home/rodrigo/ros2_ws/src/bug_tangent_pkg': AMENT_PREFIX_PATH=/home/rodrigo/ros2_ws/install/a_star_map_publisher:/home/rodrigo/ros2_ws/install/puzzlebot_align_pkg:/home/rodrigo/ros2_ws/install/puzzlebot_sim:/home/rodrigo/ros2_ws/install/bug_tangent_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rodrigo/ros2_ws/build/bug_tangent_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages:/home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages:/home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages:/home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bug_tangent_pkg build --build-base /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build install --record /home/rodrigo/ros2_ws/build/bug_tangent_pkg/install.log --single-version-externally-managed install_data
+[1.154s] running egg_info
+[1.154s] creating ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info
+[1.177s] writing ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/PKG-INFO
+[1.177s] writing dependency_links to ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/dependency_links.txt
+[1.177s] writing entry points to ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/entry_points.txt
+[1.177s] writing requirements to ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/requires.txt
+[1.177s] writing top-level names to ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/top_level.txt
+[1.177s] writing manifest file '../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/SOURCES.txt'
+[1.221s] reading manifest file '../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/SOURCES.txt'
+[1.222s] writing manifest file '../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info/SOURCES.txt'
+[1.222s] running build
+[1.222s] running build_py
+[1.222s] creating /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build
+[1.223s] creating /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib
+[1.223s] creating /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg
+[1.223s] copying bug_tangent_pkg/bug_tangent_node.py -> /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg
+[1.223s] copying bug_tangent_pkg/lidar_node.py -> /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg
+[1.223s] copying bug_tangent_pkg/__init__.py -> /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg
+[1.223s] running install
+[1.228s] running install_lib
+[1.251s] creating /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg
+[1.251s] copying /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg/bug_tangent_node.py -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg
+[1.251s] copying /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg/lidar_node.py -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg
+[1.251s] copying /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build/lib/bug_tangent_pkg/__init__.py -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg
+[1.252s] byte-compiling /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg/bug_tangent_node.py to bug_tangent_node.cpython-312.pyc
+[1.254s] byte-compiling /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg/lidar_node.py to lidar_node.cpython-312.pyc
+[1.256s] byte-compiling /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg/__init__.py to __init__.cpython-312.pyc
+[1.256s] running install_data
+[1.256s] creating /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/ament_index
+[1.256s] creating /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/ament_index/resource_index
+[1.256s] creating /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/ament_index/resource_index/packages
+[1.256s] copying resource/bug_tangent_pkg -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/ament_index/resource_index/packages
+[1.256s] copying package.xml -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/bug_tangent_pkg
+[1.256s] creating /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/bug_tangent_pkg/launch
+[1.257s] copying launch/bug_tangent_launch.py -> /home/rodrigo/ros2_ws/install/bug_tangent_pkg/share/bug_tangent_pkg/launch
+[1.257s] running install_egg_info
+[1.281s] Copying ../../build/bug_tangent_pkg/bug_tangent_pkg.egg-info to /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages/bug_tangent_pkg-0.0.0-py3.12.egg-info
+[1.282s] running install_scripts
+[1.431s] Installing bug_tangent_node script to /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/bug_tangent_pkg
+[1.431s] Installing lidar_node script to /home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/bug_tangent_pkg
+[1.431s] writing list of installed files to '/home/rodrigo/ros2_ws/build/bug_tangent_pkg/install.log'
+[1.454s] Invoked command in '/home/rodrigo/ros2_ws/src/bug_tangent_pkg' returned '0': AMENT_PREFIX_PATH=/home/rodrigo/ros2_ws/install/a_star_map_publisher:/home/rodrigo/ros2_ws/install/puzzlebot_align_pkg:/home/rodrigo/ros2_ws/install/puzzlebot_sim:/home/rodrigo/ros2_ws/install/bug_tangent_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rodrigo/ros2_ws/build/bug_tangent_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages:/home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages:/home/rodrigo/ros2_ws/install/puzzlebot_align_pkg/lib/python3.12/site-packages:/home/rodrigo/ros2_ws/install/bug_tangent_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bug_tangent_pkg build --build-base /home/rodrigo/ros2_ws/build/bug_tangent_pkg/build install --record /home/rodrigo/ros2_ws/build/bug_tangent_pkg/install.log --single-version-externally-managed install_data

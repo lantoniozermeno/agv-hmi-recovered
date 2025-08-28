@@ -1,0 +1,10 @@
+[console_scripts]
+a_star_node = a_star_map_publisher.a_star_node:main
+cmd_vel_to_encoders_node = a_star_map_publisher.cmd_vel_to_encoders_node:main
+frame_publisher = a_star_map_publisher.joint_state_pub:main
+localisation = a_star_map_publisher.localisation:main
+map_publisher = a_star_map_publisher.map_publisher:main
+path_follower_node = a_star_map_publisher.path_follower_node:main
+point_stabilisation_control = a_star_map_publisher.point_stabilisation_control:main
+puzzlebot_kinematic_model = a_star_map_publisher.puzzlebot_sim:main
+

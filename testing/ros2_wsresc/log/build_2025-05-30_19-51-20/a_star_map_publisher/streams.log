@@ -1,0 +1,26 @@
+[1.009s] Invoking command in '/home/rodrigo/ros2_ws/src/a_star_map': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rodrigo/ros2_ws/build/a_star_map_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/a_star_map_publisher build --build-base /home/rodrigo/ros2_ws/build/a_star_map_publisher/build install --record /home/rodrigo/ros2_ws/build/a_star_map_publisher/install.log --single-version-externally-managed install_data
+[1.304s] running egg_info
+[1.327s] writing ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/PKG-INFO
+[1.327s] writing dependency_links to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/dependency_links.txt
+[1.327s] writing entry points to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/entry_points.txt
+[1.327s] writing requirements to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/requires.txt
+[1.327s] writing top-level names to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/top_level.txt
+[1.370s] reading manifest file '../../build/a_star_map_publisher/a_star_map_publisher.egg-info/SOURCES.txt'
+[1.371s] writing manifest file '../../build/a_star_map_publisher/a_star_map_publisher.egg-info/SOURCES.txt'
+[1.371s] running build
+[1.371s] running build_py
+[1.371s] running install
+[1.375s] running install_lib
+[1.387s] running install_data
+[1.387s] running install_egg_info
+[1.398s] removing '/home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher-0.0.0-py3.12.egg-info' (and everything under it)
+[1.398s] Copying ../../build/a_star_map_publisher/a_star_map_publisher.egg-info to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher-0.0.0-py3.12.egg-info
+[1.398s] running install_scripts
+[1.476s] Installing a_star_node script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.476s] Installing cmd_vel_to_encoders_node script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.477s] Installing frame_publisher_node script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.477s] Installing map_publisher script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.477s] Installing path_follower_node script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.477s] Installing simple_robot_simulator script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.477s] writing list of installed files to '/home/rodrigo/ros2_ws/build/a_star_map_publisher/install.log'
+[1.496s] Invoked command in '/home/rodrigo/ros2_ws/src/a_star_map' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rodrigo/ros2_ws/build/a_star_map_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/a_star_map_publisher build --build-base /home/rodrigo/ros2_ws/build/a_star_map_publisher/build install --record /home/rodrigo/ros2_ws/build/a_star_map_publisher/install.log --single-version-externally-managed install_data

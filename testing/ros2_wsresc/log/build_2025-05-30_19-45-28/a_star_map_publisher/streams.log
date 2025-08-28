@@ -1,0 +1,66 @@
+[0.856s] Invoking command in '/home/rodrigo/ros2_ws/src/a_star_map': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rodrigo/ros2_ws/build/a_star_map_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/a_star_map_publisher build --build-base /home/rodrigo/ros2_ws/build/a_star_map_publisher/build install --record /home/rodrigo/ros2_ws/build/a_star_map_publisher/install.log --single-version-externally-managed install_data
+[1.149s] running egg_info
+[1.149s] creating ../../build/a_star_map_publisher/a_star_map_publisher.egg-info
+[1.171s] writing ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/PKG-INFO
+[1.171s] writing dependency_links to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/dependency_links.txt
+[1.171s] writing entry points to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/entry_points.txt
+[1.171s] writing requirements to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/requires.txt
+[1.171s] writing top-level names to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/top_level.txt
+[1.171s] writing manifest file '../../build/a_star_map_publisher/a_star_map_publisher.egg-info/SOURCES.txt'
+[1.218s] reading manifest file '../../build/a_star_map_publisher/a_star_map_publisher.egg-info/SOURCES.txt'
+[1.219s] writing manifest file '../../build/a_star_map_publisher/a_star_map_publisher.egg-info/SOURCES.txt'
+[1.219s] running build
+[1.222s] running build_py
+[1.222s] creating /home/rodrigo/ros2_ws/build/a_star_map_publisher/build
+[1.222s] creating /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib
+[1.222s] creating /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[1.222s] copying a_star_map_publisher/map_publisher.py -> /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[1.222s] copying a_star_map_publisher/frame_publisher_node.py -> /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[1.222s] copying a_star_map_publisher/a_star_node.py -> /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[1.222s] copying a_star_map_publisher/cmd_vel_to_encoders_node.py -> /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[1.222s] copying a_star_map_publisher/simple_robot_simulator.py -> /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[1.222s] copying a_star_map_publisher/a_star_planner.py -> /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[1.222s] copying a_star_map_publisher/path_follower_node.py -> /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[1.222s] copying a_star_map_publisher/__init__.py -> /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher
+[1.222s] running install
+[1.226s] running install_lib
+[1.250s] creating /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher
+[1.250s] copying /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/map_publisher.py -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher
+[1.250s] copying /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/frame_publisher_node.py -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher
+[1.250s] copying /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/a_star_node.py -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher
+[1.250s] copying /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/cmd_vel_to_encoders_node.py -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher
+[1.251s] copying /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/simple_robot_simulator.py -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher
+[1.251s] copying /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/a_star_planner.py -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher
+[1.251s] copying /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/path_follower_node.py -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher
+[1.251s] copying /home/rodrigo/ros2_ws/build/a_star_map_publisher/build/lib/a_star_map_publisher/__init__.py -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher
+[1.252s] byte-compiling /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher/map_publisher.py to map_publisher.cpython-312.pyc
+[1.253s] byte-compiling /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher/frame_publisher_node.py to frame_publisher_node.cpython-312.pyc
+[1.254s] byte-compiling /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher/a_star_node.py to a_star_node.cpython-312.pyc
+[1.257s] byte-compiling /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher/cmd_vel_to_encoders_node.py to cmd_vel_to_encoders_node.cpython-312.pyc
+[1.257s] byte-compiling /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher/simple_robot_simulator.py to simple_robot_simulator.cpython-312.pyc
+[1.258s] byte-compiling /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher/a_star_planner.py to a_star_planner.cpython-312.pyc
+[1.260s] byte-compiling /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher/path_follower_node.py to path_follower_node.cpython-312.pyc
+[1.261s] byte-compiling /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher/__init__.py to __init__.cpython-312.pyc
+[1.262s] running install_data
+[1.262s] creating /home/rodrigo/ros2_ws/install/a_star_map_publisher/share/ament_index
+[1.262s] creating /home/rodrigo/ros2_ws/install/a_star_map_publisher/share/ament_index/resource_index
+[1.262s] creating /home/rodrigo/ros2_ws/install/a_star_map_publisher/share/ament_index/resource_index/packages
+[1.262s] copying resource/a_star_map_publisher -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/share/ament_index/resource_index/packages
+[1.262s] copying package.xml -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/share/a_star_map_publisher
+[1.262s] creating /home/rodrigo/ros2_ws/install/a_star_map_publisher/share/a_star_map_publisher/launch
+[1.262s] copying launch/full_sim_launch.py -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/share/a_star_map_publisher/launch
+[1.262s] copying launch/load_map.launch.py -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/share/a_star_map_publisher/launch
+[1.263s] creating /home/rodrigo/ros2_ws/install/a_star_map_publisher/share/a_star_map_publisher/maps
+[1.263s] copying maps/mapa_slam.pgm -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/share/a_star_map_publisher/maps
+[1.263s] copying maps/mapa_slam.yaml -> /home/rodrigo/ros2_ws/install/a_star_map_publisher/share/a_star_map_publisher/maps
+[1.263s] running install_egg_info
+[1.287s] Copying ../../build/a_star_map_publisher/a_star_map_publisher.egg-info to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages/a_star_map_publisher-0.0.0-py3.12.egg-info
+[1.288s] running install_scripts
+[1.433s] Installing a_star_node script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.433s] Installing cmd_vel_to_encoders_node script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.433s] Installing frame_publisher_node script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.433s] Installing map_publisher script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.433s] Installing path_follower_node script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.433s] Installing simple_robot_simulator script to /home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[1.433s] writing list of installed files to '/home/rodrigo/ros2_ws/build/a_star_map_publisher/install.log'
+[1.460s] Invoked command in '/home/rodrigo/ros2_ws/src/a_star_map' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/rodrigo/ros2_ws/build/a_star_map_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodrigo/ros2_ws/install/a_star_map_publisher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/a_star_map_publisher build --build-base /home/rodrigo/ros2_ws/build/a_star_map_publisher/build install --record /home/rodrigo/ros2_ws/build/a_star_map_publisher/install.log --single-version-externally-managed install_data

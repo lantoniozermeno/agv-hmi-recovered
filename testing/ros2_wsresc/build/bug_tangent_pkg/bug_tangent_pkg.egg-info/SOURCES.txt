@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+bug_tangent_pkg/__init__.py
+bug_tangent_pkg/bug_tangent_node.py
+bug_tangent_pkg/lidar_node.py
+bug_tangent_pkg.egg-info/PKG-INFO
+bug_tangent_pkg.egg-info/SOURCES.txt
+bug_tangent_pkg.egg-info/dependency_links.txt
+bug_tangent_pkg.egg-info/entry_points.txt
+bug_tangent_pkg.egg-info/requires.txt
+bug_tangent_pkg.egg-info/top_level.txt
+bug_tangent_pkg.egg-info/zip-safe
+launch/bug_tangent_launch.py
+resource/bug_tangent_pkg

@@ -1,0 +1,9 @@
+source;share/bug_tangent_pkg/hook/pythonpath.ps1
+source;share/bug_tangent_pkg/hook/pythonpath.dsv
+source;share/bug_tangent_pkg/hook/pythonpath.sh
+source;share/bug_tangent_pkg/hook/ament_prefix_path.ps1
+source;share/bug_tangent_pkg/hook/ament_prefix_path.dsv
+source;share/bug_tangent_pkg/hook/ament_prefix_path.sh
+source;../../build/bug_tangent_pkg/share/bug_tangent_pkg/hook/pythonpath_develop.ps1
+source;../../build/bug_tangent_pkg/share/bug_tangent_pkg/hook/pythonpath_develop.dsv
+source;../../build/bug_tangent_pkg/share/bug_tangent_pkg/hook/pythonpath_develop.sh

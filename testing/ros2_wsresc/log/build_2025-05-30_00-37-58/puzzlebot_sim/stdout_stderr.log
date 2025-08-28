@@ -1,0 +1,49 @@
+-- The C compiler identification is GNU 8.4.0
+-- The CXX compiler identification is GNU 8.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.6 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3.8 (found version "3.8.10") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.12.9 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/puzzlebot/ros2_wsresc/build/puzzlebot_sim
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/urdf/puzzlebot_jetson_lidar.urdf
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/meshes/MCR2_caster_wheel.stl
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/meshes/MCR2_puzzlebot_base.stl
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/meshes/MCR2_puzzlebot_jetson_base.stl
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/meshes/MCR2_puzzlebot_jetson_lidar_base.stl
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/meshes/MCR2_wheel.stl
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/meshes/Puzzlebot_Caster_Wheel.stl
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/meshes/Puzzlebot_Jetson_Lidar_Edition_Base.stl
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/meshes/Puzzlebot_Wheel.stl
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/ament_index/resource_index/package_run_dependencies/puzzlebot_sim
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/ament_index/resource_index/parent_prefix_path/puzzlebot_sim
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/environment/ament_prefix_path.sh
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/environment/ament_prefix_path.dsv
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/environment/path.sh
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/environment/path.dsv
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/local_setup.bash
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/local_setup.sh
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/local_setup.zsh
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/local_setup.dsv
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.dsv
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/ament_index/resource_index/packages/puzzlebot_sim
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/cmake/puzzlebot_simConfig.cmake
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/cmake/puzzlebot_simConfig-version.cmake
+-- Symlinking: /home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.xml

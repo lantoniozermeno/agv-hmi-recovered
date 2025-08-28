@@ -1,0 +1,86 @@
+running egg_info
+creating ../../build/puzzlebot_sim/puzzlebot_sim.egg-info
+writing ../../build/puzzlebot_sim/puzzlebot_sim.egg-info/PKG-INFO
+writing dependency_links to ../../build/puzzlebot_sim/puzzlebot_sim.egg-info/dependency_links.txt
+writing entry points to ../../build/puzzlebot_sim/puzzlebot_sim.egg-info/entry_points.txt
+writing requirements to ../../build/puzzlebot_sim/puzzlebot_sim.egg-info/requires.txt
+writing top-level names to ../../build/puzzlebot_sim/puzzlebot_sim.egg-info/top_level.txt
+writing manifest file '../../build/puzzlebot_sim/puzzlebot_sim.egg-info/SOURCES.txt'
+reading manifest file '../../build/puzzlebot_sim/puzzlebot_sim.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/puzzlebot_sim/puzzlebot_sim.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build
+creating /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib
+creating /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+copying puzzlebot_sim/kalman_filter.py -> /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+copying puzzlebot_sim/odom_comparator.py -> /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+copying puzzlebot_sim/joint_state_pub.py -> /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+copying puzzlebot_sim/puzzlebot_sim.py -> /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+copying puzzlebot_sim/localisation.py -> /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+copying puzzlebot_sim/map_loader_publisher.py -> /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+copying puzzlebot_sim/__init__.py -> /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+copying puzzlebot_sim/point_stabilisation_control.py -> /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+copying puzzlebot_sim/aruco_pose.py -> /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+running install
+running install_lib
+creating /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+copying /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/kalman_filter.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+copying /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/odom_comparator.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+copying /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/joint_state_pub.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+copying /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/puzzlebot_sim.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+copying /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/localisation.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+copying /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/map_loader_publisher.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+copying /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/__init__.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+copying /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/point_stabilisation_control.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+copying /home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/aruco_pose.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/kalman_filter.py to kalman_filter.cpython-310.pyc
+byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/odom_comparator.py to odom_comparator.cpython-310.pyc
+byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/joint_state_pub.py to joint_state_pub.cpython-310.pyc
+byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/puzzlebot_sim.py to puzzlebot_sim.cpython-310.pyc
+byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/localisation.py to localisation.cpython-310.pyc
+byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/map_loader_publisher.py to map_loader_publisher.cpython-310.pyc
+byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/point_stabilisation_control.py to point_stabilisation_control.cpython-310.pyc
+byte-compiling /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/aruco_pose.py to aruco_pose.cpython-310.pyc
+running install_data
+creating /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/ament_index
+creating /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/ament_index/resource_index
+creating /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/ament_index/resource_index/packages
+copying resource/puzzlebot_sim -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/ament_index/resource_index/packages
+copying package.xml -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim
+creating /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/launch
+copying launch/unified_navigation_launch.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/launch
+copying launch/puzzlebot_launch.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/launch
+copying launch/real_robot_navigation_launch.py -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/launch
+creating /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/config
+copying config/calibration_matrix.yaml -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/config
+creating /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/rviz
+copying rviz/puzzlebot_rviz.rviz -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/rviz
+creating /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+copying meshes/MCR2_puzzlebot_jetson_lidar_base.stl -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+copying meshes/MCR2_puzzlebot_jetson_base.stl -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+copying meshes/MCR2_wheel.stl -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+copying meshes/Puzzlebot_Wheel.stl -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+copying meshes/MCR2_caster_wheel.stl -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+copying meshes/MCR2_puzzlebot_base.stl -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+copying meshes/Puzzlebot_Jetson_Lidar_Edition_Base.stl -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+copying meshes/Puzzlebot_Caster_Wheel.stl -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+creating /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/urdf
+copying urdf/puzzlebot.urdf -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/urdf
+creating /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/maps
+copying maps/mapa_ahorasideveritas3.pgm -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/maps
+copying maps/mapa_ahorasideveritas3.yaml -> /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/share/puzzlebot_sim/maps
+running install_egg_info
+Copying ../../build/puzzlebot_sim/puzzlebot_sim.egg-info to /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim-0.0.0-py3.10.egg-info
+running install_scripts
+Installing aruco_pose_node script to /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+Installing joint_state_pub script to /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+Installing kalman_filter_node script to /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+Installing localisation script to /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+Installing map_loader_publisher script to /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+Installing odom_comparator script to /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+Installing point_stabilisation_control script to /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+Installing puzzlebot_kinematic_model script to /home/luis/act8vo/Pruebas/computer_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+writing list of installed files to '/home/luis/act8vo/Pruebas/computer_ws/build/puzzlebot_sim/install.log'

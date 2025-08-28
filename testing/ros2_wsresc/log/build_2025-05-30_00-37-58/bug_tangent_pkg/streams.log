@@ -1,0 +1,28 @@
+[3.159s] Invoking command in '/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg': AMENT_PREFIX_PATH=/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher:${AMENT_PREFIX_PATH} PYTHONPATH=/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/prefix_override:/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/python3.8/site-packages:/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher:/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/build --no-deps symlink_data
+[4.379s] running develop
+[5.175s] running egg_info
+[5.176s] creating bug_tangent_pkg.egg-info
+[5.176s] writing bug_tangent_pkg.egg-info/PKG-INFO
+[5.177s] writing dependency_links to bug_tangent_pkg.egg-info/dependency_links.txt
+[5.178s] writing entry points to bug_tangent_pkg.egg-info/entry_points.txt
+[5.179s] writing requirements to bug_tangent_pkg.egg-info/requires.txt
+[5.179s] writing top-level names to bug_tangent_pkg.egg-info/top_level.txt
+[5.180s] writing manifest file 'bug_tangent_pkg.egg-info/SOURCES.txt'
+[5.325s] reading manifest file 'bug_tangent_pkg.egg-info/SOURCES.txt'
+[5.327s] writing manifest file 'bug_tangent_pkg.egg-info/SOURCES.txt'
+[5.530s] running build_ext
+[5.531s] Creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/python3.8/site-packages/site.py
+[5.539s] Creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/python3.8/site-packages/bug-tangent-pkg.egg-link (link to .)
+[5.541s] Installing bug_tangent_node script to /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/bug_tangent_pkg
+[5.542s] Installing lidar_node script to /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/bug_tangent_pkg
+[5.543s] 
+[5.543s] Installed /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg
+[5.544s] running symlink_data
+[5.544s] creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/ament_index
+[5.545s] creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/ament_index/resource_index
+[5.545s] creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/ament_index/resource_index/packages
+[5.546s] symbolically linking /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/resource/bug_tangent_pkg -> /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/ament_index/resource_index/packages
+[5.546s] symbolically linking /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/package.xml -> /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg
+[5.546s] creating /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/launch
+[5.547s] symbolically linking /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/launch/bug_tangent_launch.py -> /home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/launch
+[5.678s] Invoked command in '/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg' returned '0': AMENT_PREFIX_PATH=/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher:${AMENT_PREFIX_PATH} PYTHONPATH=/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/prefix_override:/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/python3.8/site-packages:/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher:/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/build --no-deps symlink_data

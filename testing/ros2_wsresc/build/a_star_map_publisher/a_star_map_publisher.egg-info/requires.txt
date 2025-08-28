@@ -1,0 +1,6 @@
+Pillow
+PyYAML
+numpy
+scipy
+setuptools
+transforms3d

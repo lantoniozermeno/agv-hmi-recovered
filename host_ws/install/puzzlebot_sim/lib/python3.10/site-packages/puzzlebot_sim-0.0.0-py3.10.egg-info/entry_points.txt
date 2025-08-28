@@ -1,0 +1,10 @@
+[console_scripts]
+aruco_pose_node = puzzlebot_sim.aruco_pose:main
+joint_state_pub = puzzlebot_sim.joint_state_pub:main
+kalman_filter_node = puzzlebot_sim.kalman_filter:main
+localisation = puzzlebot_sim.localisation:main
+map_loader_publisher = puzzlebot_sim.map_loader_publisher:main
+odom_comparator = puzzlebot_sim.odom_comparator:main
+point_stabilisation_control = puzzlebot_sim.point_stabilisation_control:main
+puzzlebot_kinematic_model = puzzlebot_sim.puzzlebot_sim:main
+

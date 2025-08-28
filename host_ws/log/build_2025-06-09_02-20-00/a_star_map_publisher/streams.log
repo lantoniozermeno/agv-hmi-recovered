@@ -1,0 +1,30 @@
+[0.613s] Invoking command in '/home/luis/act8vo/Pruebas/computer_ws/src/a_star_map': PYTHONPATH=/home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/prefix_override:/home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/a_star_map_publisher build --build-base /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build install --record /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/install.log --single-version-externally-managed install_data
+[0.758s] running egg_info
+[0.759s] writing ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/PKG-INFO
+[0.759s] writing dependency_links to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/dependency_links.txt
+[0.759s] writing entry points to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/entry_points.txt
+[0.759s] writing requirements to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/requires.txt
+[0.759s] writing top-level names to ../../build/a_star_map_publisher/a_star_map_publisher.egg-info/top_level.txt
+[0.760s] reading manifest file '../../build/a_star_map_publisher/a_star_map_publisher.egg-info/SOURCES.txt'
+[0.769s] writing manifest file '../../build/a_star_map_publisher/a_star_map_publisher.egg-info/SOURCES.txt'
+[0.769s] running build
+[0.769s] running build_py
+[0.770s] running install
+[0.770s] running install_lib
+[0.770s] running install_data
+[0.770s] copying launch/computer_mapping_launch.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/a_star_map_publisher/launch
+[0.771s] copying launch/computer_aruco_verification_launch.py -> /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/share/a_star_map_publisher/launch
+[0.771s] running install_egg_info
+[0.771s] removing '/home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher-0.0.0-py3.10.egg-info' (and everything under it)
+[0.772s] Copying ../../build/a_star_map_publisher/a_star_map_publisher.egg-info to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages/a_star_map_publisher-0.0.0-py3.10.egg-info
+[0.772s] running install_scripts
+[0.785s] Installing a_star_node script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.785s] Installing cmd_vel_to_encoders_node script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.785s] Installing frame_publisher script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.786s] Installing localisation script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.786s] Installing map_publisher script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.786s] Installing path_follower_node script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.786s] Installing point_stabilisation_control script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.786s] Installing puzzlebot_kinematic_model script to /home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/a_star_map_publisher
+[0.786s] writing list of installed files to '/home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/install.log'
+[0.801s] Invoked command in '/home/luis/act8vo/Pruebas/computer_ws/src/a_star_map' returned '0': PYTHONPATH=/home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/prefix_override:/home/luis/act8vo/Pruebas/computer_ws/install/a_star_map_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ../../build/a_star_map_publisher build --build-base /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/build install --record /home/luis/act8vo/Pruebas/computer_ws/build/a_star_map_publisher/install.log --single-version-externally-managed install_data

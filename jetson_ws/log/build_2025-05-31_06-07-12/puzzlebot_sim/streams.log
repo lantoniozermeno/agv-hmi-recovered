@@ -1,0 +1,67 @@
+[0.415s] Invoking command in '/docker-share/puzzlebot_ws/puzzlebot/ros2_ws/src/puzzlebot_sim': PYTHONPATH=/docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/puzzlebot_sim build --build-base /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build install --record /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/install.log --single-version-externally-managed install_data
+[0.574s] running egg_info
+[0.574s] creating ../../build/puzzlebot_sim/puzzlebot_sim.egg-info
+[0.574s] writing ../../build/puzzlebot_sim/puzzlebot_sim.egg-info/PKG-INFO
+[0.574s] writing dependency_links to ../../build/puzzlebot_sim/puzzlebot_sim.egg-info/dependency_links.txt
+[0.574s] writing entry points to ../../build/puzzlebot_sim/puzzlebot_sim.egg-info/entry_points.txt
+[0.575s] writing requirements to ../../build/puzzlebot_sim/puzzlebot_sim.egg-info/requires.txt
+[0.575s] writing top-level names to ../../build/puzzlebot_sim/puzzlebot_sim.egg-info/top_level.txt
+[0.575s] writing manifest file '../../build/puzzlebot_sim/puzzlebot_sim.egg-info/SOURCES.txt'
+[0.578s] reading manifest file '../../build/puzzlebot_sim/puzzlebot_sim.egg-info/SOURCES.txt'
+[0.578s] adding license file 'LICENSE'
+[0.579s] writing manifest file '../../build/puzzlebot_sim/puzzlebot_sim.egg-info/SOURCES.txt'
+[0.579s] running build
+[0.579s] running build_py
+[0.579s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build
+[0.579s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib
+[0.579s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+[0.579s] copying puzzlebot_sim/joint_state_pub.py -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+[0.579s] copying puzzlebot_sim/puzzlebot_sim.py -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+[0.579s] copying puzzlebot_sim/localisation.py -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+[0.579s] copying puzzlebot_sim/point_stabilisation_control.py -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+[0.579s] copying puzzlebot_sim/__init__.py -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim
+[0.579s] running install
+[0.579s] running install_lib
+[0.580s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+[0.580s] copying /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/joint_state_pub.py -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+[0.580s] copying /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/puzzlebot_sim.py -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+[0.580s] copying /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/localisation.py -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+[0.580s] copying /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/point_stabilisation_control.py -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+[0.580s] copying /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build/lib/puzzlebot_sim/__init__.py -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim
+[0.580s] byte-compiling /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/joint_state_pub.py to joint_state_pub.cpython-310.pyc
+[0.581s] byte-compiling /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/puzzlebot_sim.py to puzzlebot_sim.cpython-310.pyc
+[0.581s] byte-compiling /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/localisation.py to localisation.cpython-310.pyc
+[0.582s] byte-compiling /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/point_stabilisation_control.py to point_stabilisation_control.cpython-310.pyc
+[0.582s] byte-compiling /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim/__init__.py to __init__.cpython-310.pyc
+[0.582s] running install_data
+[0.583s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/ament_index
+[0.583s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/ament_index/resource_index
+[0.583s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/ament_index/resource_index/packages
+[0.583s] copying resource/puzzlebot_sim -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/ament_index/resource_index/packages
+[0.583s] copying package.xml -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim
+[0.583s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/launch
+[0.583s] copying launch/puzzlebot_launch.py -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/launch
+[0.583s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/config
+[0.583s] copying config/mapper_params_online_async.yaml -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/config
+[0.583s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/rviz
+[0.583s] copying rviz/puzzlebot_rviz.rviz -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/rviz
+[0.583s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+[0.583s] copying meshes/Puzzlebot_Jetson_Lidar_Edition_Base.stl -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+[0.583s] copying meshes/MCR2_puzzlebot_base.stl -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+[0.583s] copying meshes/MCR2_puzzlebot_jetson_lidar_base.stl -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+[0.584s] copying meshes/MCR2_caster_wheel.stl -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+[0.584s] copying meshes/Puzzlebot_Caster_Wheel.stl -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+[0.584s] copying meshes/MCR2_wheel.stl -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+[0.584s] copying meshes/Puzzlebot_Wheel.stl -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+[0.584s] copying meshes/MCR2_puzzlebot_jetson_base.stl -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/meshes
+[0.584s] creating /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/urdf
+[0.585s] copying urdf/puzzlebot.urdf -> /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/share/puzzlebot_sim/urdf
+[0.585s] running install_egg_info
+[0.586s] Copying ../../build/puzzlebot_sim/puzzlebot_sim.egg-info to /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages/puzzlebot_sim-0.0.0-py3.10.egg-info
+[0.587s] running install_scripts
+[0.600s] Installing joint_state_pub script to /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+[0.600s] Installing localisation script to /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+[0.600s] Installing point_stabilisation_control script to /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+[0.600s] Installing puzzlebot_kinematic_model script to /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/puzzlebot_sim
+[0.600s] writing list of installed files to '/docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/install.log'
+[0.616s] Invoked command in '/docker-share/puzzlebot_ws/puzzlebot/ros2_ws/src/puzzlebot_sim' returned '0': PYTHONPATH=/docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/docker-share/puzzlebot_ws/puzzlebot/ros2_ws/install/puzzlebot_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/puzzlebot_sim build --build-base /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/build install --record /docker-share/puzzlebot_ws/puzzlebot/ros2_ws/build/puzzlebot_sim/install.log --single-version-externally-managed install_data

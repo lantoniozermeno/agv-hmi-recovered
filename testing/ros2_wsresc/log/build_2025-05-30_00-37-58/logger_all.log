@@ -1,0 +1,310 @@
+[2.964s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[2.964s] DEBUG:colcon:Parsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f9a19f970>>, merge_install=False, meson_args=[], metas=['./colcon.meta'], mixin=None, mixin_files=None, mixin_verb=('build',), packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=4, paths=None, symlink_install=True, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f9a19f970>, verb_name='build', verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f9a19fe50>)
+[3.989s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[3.989s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[3.989s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[3.989s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[3.989s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[3.990s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[3.990s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/puzzlebot/ros2_wsresc'
+[3.990s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[3.991s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[3.991s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[3.991s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[3.991s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[3.992s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[3.992s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[3.992s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[3.992s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[4.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'meson', 'python']
+[4.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[4.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'meson'
+[4.064s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[4.064s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[4.064s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[4.065s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[4.065s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[4.065s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[4.066s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[4.066s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[4.066s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[4.066s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[4.067s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[4.067s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[4.070s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[4.071s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[4.071s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[4.071s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[4.071s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[4.072s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[4.072s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[4.072s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[4.072s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[4.073s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'meson', 'python']
+[4.073s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[4.073s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'meson'
+[4.073s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[4.073s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[4.073s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[4.074s] Level 1:colcon.colcon_core.package_identification:_identify(src/a_star_map) by extensions ['ignore', 'ignore_ament_install']
+[4.075s] Level 1:colcon.colcon_core.package_identification:_identify(src/a_star_map) by extension 'ignore'
+[4.075s] Level 1:colcon.colcon_core.package_identification:_identify(src/a_star_map) by extension 'ignore_ament_install'
+[4.075s] Level 1:colcon.colcon_core.package_identification:_identify(src/a_star_map) by extensions ['colcon_pkg']
+[4.075s] Level 1:colcon.colcon_core.package_identification:_identify(src/a_star_map) by extension 'colcon_pkg'
+[4.075s] Level 1:colcon.colcon_core.package_identification:_identify(src/a_star_map) by extensions ['colcon_meta']
+[4.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/a_star_map) by extension 'colcon_meta'
+[4.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/a_star_map) by extensions ['ros']
+[4.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/a_star_map) by extension 'ros'
+[4.093s] DEBUG:colcon.colcon_core.package_identification:Package 'src/a_star_map' with type 'ros.ament_python' and name 'a_star_map_publisher'
+[4.093s] Level 1:colcon.colcon_core.package_identification:_identify(src/bug_tangent_pkg) by extensions ['ignore', 'ignore_ament_install']
+[4.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/bug_tangent_pkg) by extension 'ignore'
+[4.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/bug_tangent_pkg) by extension 'ignore_ament_install'
+[4.094s] Level 1:colcon.colcon_core.package_identification:_identify(src/bug_tangent_pkg) by extensions ['colcon_pkg']
+[4.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/bug_tangent_pkg) by extension 'colcon_pkg'
+[4.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/bug_tangent_pkg) by extensions ['colcon_meta']
+[4.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/bug_tangent_pkg) by extension 'colcon_meta'
+[4.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/bug_tangent_pkg) by extensions ['ros']
+[4.095s] Level 1:colcon.colcon_core.package_identification:_identify(src/bug_tangent_pkg) by extension 'ros'
+[4.100s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bug_tangent_pkg' with type 'ros.ament_python' and name 'bug_tangent_pkg'
+[4.101s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_align_pkg) by extensions ['ignore', 'ignore_ament_install']
+[4.101s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_align_pkg) by extension 'ignore'
+[4.102s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_align_pkg) by extension 'ignore_ament_install'
+[4.102s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_align_pkg) by extensions ['colcon_pkg']
+[4.102s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_align_pkg) by extension 'colcon_pkg'
+[4.102s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_align_pkg) by extensions ['colcon_meta']
+[4.102s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_align_pkg) by extension 'colcon_meta'
+[4.103s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_align_pkg) by extensions ['ros']
+[4.103s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_align_pkg) by extension 'ros'
+[4.107s] DEBUG:colcon.colcon_core.package_identification:Package 'src/puzzlebot_align_pkg' with type 'ros.ament_python' and name 'puzzlebot_align_pkg'
+[4.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_sim) by extensions ['ignore', 'ignore_ament_install']
+[4.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_sim) by extension 'ignore'
+[4.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_sim) by extension 'ignore_ament_install'
+[4.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_sim) by extensions ['colcon_pkg']
+[4.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_sim) by extension 'colcon_pkg'
+[4.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_sim) by extensions ['colcon_meta']
+[4.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_sim) by extension 'colcon_meta'
+[4.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_sim) by extensions ['ros']
+[4.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/puzzlebot_sim) by extension 'ros'
+[4.111s] DEBUG:colcon.colcon_core.package_identification:Package 'src/puzzlebot_sim' with type 'ros.ament_cmake' and name 'puzzlebot_sim'
+[4.112s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[4.112s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[4.112s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[4.112s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[4.112s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[4.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[4.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[4.222s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/puzzlebot/ros2_ws/install
+[4.239s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 9 installed packages in /home/puzzlebot/ros2_packages_ws/install
+[4.250s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 333 installed packages in /opt/ros/humble
+[4.265s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[4.946s] Level 5:colcon.colcon_core.verb:set package 'a_star_map_publisher' build argument 'cmake_args' from command line to 'None'
+[4.947s] Level 5:colcon.colcon_core.verb:set package 'a_star_map_publisher' build argument 'cmake_target' from command line to 'None'
+[4.947s] Level 5:colcon.colcon_core.verb:set package 'a_star_map_publisher' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[4.947s] Level 5:colcon.colcon_core.verb:set package 'a_star_map_publisher' build argument 'cmake_clean_cache' from command line to 'False'
+[4.947s] Level 5:colcon.colcon_core.verb:set package 'a_star_map_publisher' build argument 'cmake_clean_first' from command line to 'False'
+[4.947s] Level 5:colcon.colcon_core.verb:set package 'a_star_map_publisher' build argument 'cmake_force_configure' from command line to 'False'
+[4.947s] Level 5:colcon.colcon_core.verb:set package 'a_star_map_publisher' build argument 'meson_args' from command line to '[]'
+[4.948s] Level 5:colcon.colcon_core.verb:set package 'a_star_map_publisher' build argument 'ament_cmake_args' from command line to 'None'
+[4.948s] Level 5:colcon.colcon_core.verb:set package 'a_star_map_publisher' build argument 'catkin_cmake_args' from command line to 'None'
+[4.948s] Level 5:colcon.colcon_core.verb:set package 'a_star_map_publisher' build argument 'catkin_skip_building_tests' from command line to 'False'
+[4.948s] DEBUG:colcon.colcon_core.verb:Building package 'a_star_map_publisher' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher', 'merge_install': False, 'meson_args': [], 'path': '/home/puzzlebot/ros2_wsresc/src/a_star_map', 'symlink_install': True, 'test_result_base': None}
+[5.021s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_align_pkg' build argument 'cmake_args' from command line to 'None'
+[5.022s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_align_pkg' build argument 'cmake_target' from command line to 'None'
+[5.022s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_align_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[5.022s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_align_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[5.022s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_align_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[5.022s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_align_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[5.022s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_align_pkg' build argument 'meson_args' from command line to '[]'
+[5.022s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_align_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[5.023s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_align_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[5.023s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_align_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[5.023s] DEBUG:colcon.colcon_core.verb:Building package 'puzzlebot_align_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg', 'merge_install': False, 'meson_args': [], 'path': '/home/puzzlebot/ros2_wsresc/src/puzzlebot_align_pkg', 'symlink_install': True, 'test_result_base': None}
+[5.099s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_sim' build argument 'cmake_args' from command line to 'None'
+[5.099s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_sim' build argument 'cmake_target' from command line to 'None'
+[5.099s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[5.099s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[5.100s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_sim' build argument 'cmake_clean_first' from command line to 'False'
+[5.100s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_sim' build argument 'cmake_force_configure' from command line to 'False'
+[5.100s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_sim' build argument 'meson_args' from command line to '[]'
+[5.100s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_sim' build argument 'ament_cmake_args' from command line to 'None'
+[5.100s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[5.100s] Level 5:colcon.colcon_core.verb:set package 'puzzlebot_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[5.100s] DEBUG:colcon.colcon_core.verb:Building package 'puzzlebot_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/puzzlebot/ros2_wsresc/build/puzzlebot_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim', 'merge_install': False, 'meson_args': [], 'path': '/home/puzzlebot/ros2_wsresc/src/puzzlebot_sim', 'symlink_install': True, 'test_result_base': None}
+[5.173s] Level 5:colcon.colcon_core.verb:set package 'bug_tangent_pkg' build argument 'cmake_args' from command line to 'None'
+[5.174s] Level 5:colcon.colcon_core.verb:set package 'bug_tangent_pkg' build argument 'cmake_target' from command line to 'None'
+[5.174s] Level 5:colcon.colcon_core.verb:set package 'bug_tangent_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[5.174s] Level 5:colcon.colcon_core.verb:set package 'bug_tangent_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[5.174s] Level 5:colcon.colcon_core.verb:set package 'bug_tangent_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[5.174s] Level 5:colcon.colcon_core.verb:set package 'bug_tangent_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[5.174s] Level 5:colcon.colcon_core.verb:set package 'bug_tangent_pkg' build argument 'meson_args' from command line to '[]'
+[5.174s] Level 5:colcon.colcon_core.verb:set package 'bug_tangent_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[5.174s] Level 5:colcon.colcon_core.verb:set package 'bug_tangent_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[5.175s] Level 5:colcon.colcon_core.verb:set package 'bug_tangent_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[5.175s] DEBUG:colcon.colcon_core.verb:Building package 'bug_tangent_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg', 'merge_install': False, 'meson_args': [], 'path': '/home/puzzlebot/ros2_wsresc/src/bug_tangent_pkg', 'symlink_install': True, 'test_result_base': None}
+[5.175s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[5.179s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[5.180s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/puzzlebot/ros2_wsresc/src/a_star_map' with build type 'ament_python'
+[5.181s] Level 1:colcon.colcon_core.shell:create_environment_hook('a_star_map_publisher', 'ament_prefix_path')
+[5.197s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[5.198s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/hook/ament_prefix_path.ps1'
+[5.200s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/hook/ament_prefix_path.dsv'
+[5.202s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/hook/ament_prefix_path.sh'
+[5.205s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.205s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.233s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/puzzlebot/ros2_wsresc/src/puzzlebot_align_pkg' with build type 'ament_python'
+[5.234s] Level 1:colcon.colcon_core.shell:create_environment_hook('puzzlebot_align_pkg', 'ament_prefix_path')
+[5.235s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/hook/ament_prefix_path.ps1'
+[5.238s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/hook/ament_prefix_path.dsv'
+[5.240s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/hook/ament_prefix_path.sh'
+[5.242s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.243s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.270s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/puzzlebot/ros2_wsresc/src/puzzlebot_sim' with build type 'ament_cmake'
+[5.271s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/puzzlebot/ros2_wsresc/src/puzzlebot_sim'
+[5.272s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.273s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.447s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/puzzlebot/ros2_wsresc/src/a_star_map'
+[6.449s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.449s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.596s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/puzzlebot/ros2_wsresc/src/puzzlebot_align_pkg'
+[7.598s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.598s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.634s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/puzzlebot/ros2_wsresc/build/puzzlebot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/puzzlebot/ros2_ws/install/puzzlebot_ros:/home/puzzlebot/ros2_ws/install/puzzlebot_gazebo:/home/puzzlebot/ros2_ws/install/puzzlebot_challenge:/home/puzzlebot/ros2_packages_ws/install/localization:/home/puzzlebot/ros2_packages_ws/install/camera_viewer:/opt/ros/humble /usr/bin/cmake /home/puzzlebot/ros2_wsresc/src/puzzlebot_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim
+[10.022s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg': PYTHONPATH=/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/prefix_override:/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/build --no-deps symlink_data
+[10.036s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher': PYTHONPATH=/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/prefix_override:/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/build --no-deps symlink_data
+[11.950s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/puzzlebot/ros2_wsresc/build/puzzlebot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/puzzlebot/ros2_ws/install/puzzlebot_ros:/home/puzzlebot/ros2_ws/install/puzzlebot_gazebo:/home/puzzlebot/ros2_ws/install/puzzlebot_challenge:/home/puzzlebot/ros2_packages_ws/install/localization:/home/puzzlebot/ros2_packages_ws/install/camera_viewer:/opt/ros/humble /usr/bin/cmake /home/puzzlebot/ros2_wsresc/src/puzzlebot_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim
+[11.962s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/puzzlebot/ros2_wsresc/build/puzzlebot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/puzzlebot/ros2_ws/install/puzzlebot_ros:/home/puzzlebot/ros2_ws/install/puzzlebot_gazebo:/home/puzzlebot/ros2_ws/install/puzzlebot_challenge:/home/puzzlebot/ros2_packages_ws/install/localization:/home/puzzlebot/ros2_packages_ws/install/camera_viewer:/opt/ros/humble /usr/bin/cmake --build /home/puzzlebot/ros2_wsresc/build/puzzlebot_sim -- -j4 -l4
+[12.114s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/puzzlebot/ros2_wsresc/build/puzzlebot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/puzzlebot/ros2_ws/install/puzzlebot_ros:/home/puzzlebot/ros2_ws/install/puzzlebot_gazebo:/home/puzzlebot/ros2_ws/install/puzzlebot_challenge:/home/puzzlebot/ros2_packages_ws/install/localization:/home/puzzlebot/ros2_packages_ws/install/camera_viewer:/opt/ros/humble /usr/bin/cmake --build /home/puzzlebot/ros2_wsresc/build/puzzlebot_sim -- -j4 -l4
+[12.248s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/puzzlebot/ros2_wsresc/build/puzzlebot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/puzzlebot/ros2_ws/install/puzzlebot_ros:/home/puzzlebot/ros2_ws/install/puzzlebot_gazebo:/home/puzzlebot/ros2_ws/install/puzzlebot_challenge:/home/puzzlebot/ros2_packages_ws/install/localization:/home/puzzlebot/ros2_packages_ws/install/camera_viewer:/opt/ros/humble /usr/bin/cmake --install /home/puzzlebot/ros2_wsresc/build/puzzlebot_sim
+[12.849s] Level 1:colcon.colcon_core.shell:create_environment_hook('puzzlebot_align_pkg', 'pythonpath_develop')
+[12.850s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/share/puzzlebot_align_pkg/hook/pythonpath_develop.ps1'
+[12.852s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg' returned '0': PYTHONPATH=/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/prefix_override:/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/build --no-deps symlink_data
+[12.854s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/share/puzzlebot_align_pkg/hook/pythonpath_develop.dsv'
+[12.856s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/build/puzzlebot_align_pkg/share/puzzlebot_align_pkg/hook/pythonpath_develop.sh'
+[12.878s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg' for CMake module files
+[12.880s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg' for CMake config files
+[12.883s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/lib'
+[12.884s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/bin'
+[12.884s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/lib/pkgconfig/puzzlebot_align_pkg.pc'
+[12.885s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/lib/python3.8/site-packages'
+[12.885s] Level 1:colcon.colcon_core.shell:create_environment_hook('puzzlebot_align_pkg', 'pythonpath')
+[12.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/hook/pythonpath.ps1'
+[12.888s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/hook/pythonpath.dsv'
+[12.890s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/hook/pythonpath.sh'
+[12.892s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/bin'
+[12.893s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(puzzlebot_align_pkg)
+[12.894s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/package.ps1'
+[12.898s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/package.dsv'
+[12.902s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/package.sh'
+[12.905s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/package.bash'
+[12.908s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/puzzlebot_align_pkg/package.zsh'
+[12.911s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/puzzlebot/ros2_wsresc/install/puzzlebot_align_pkg/share/colcon-core/packages/puzzlebot_align_pkg)
+[12.915s] Level 1:colcon.colcon_core.shell:create_environment_hook('a_star_map_publisher', 'pythonpath_develop')
+[12.916s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/share/a_star_map_publisher/hook/pythonpath_develop.ps1'
+[12.919s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher' returned '0': PYTHONPATH=/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/prefix_override:/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/build --no-deps symlink_data
+[12.920s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/share/a_star_map_publisher/hook/pythonpath_develop.dsv'
+[12.921s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher/share/a_star_map_publisher/hook/pythonpath_develop.sh'
+[12.924s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher' for CMake module files
+[12.926s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher' for CMake config files
+[12.929s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib'
+[12.929s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/bin'
+[12.930s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/pkgconfig/a_star_map_publisher.pc'
+[12.930s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/python3.8/site-packages'
+[12.931s] Level 1:colcon.colcon_core.shell:create_environment_hook('a_star_map_publisher', 'pythonpath')
+[12.932s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/hook/pythonpath.ps1'
+[12.933s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/hook/pythonpath.dsv'
+[12.935s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/hook/pythonpath.sh'
+[12.937s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/bin'
+[12.938s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(a_star_map_publisher)
+[12.940s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/package.ps1'
+[12.942s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/package.dsv'
+[12.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/package.sh'
+[12.946s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/package.bash'
+[12.948s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/a_star_map_publisher/package.zsh'
+[12.949s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/share/colcon-core/packages/a_star_map_publisher)
+[12.950s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/puzzlebot/ros2_wsresc/src/bug_tangent_pkg' with build type 'ament_python'
+[12.951s] Level 1:colcon.colcon_core.shell:create_environment_hook('bug_tangent_pkg', 'ament_prefix_path')
+[12.952s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/hook/ament_prefix_path.ps1'
+[12.955s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/hook/ament_prefix_path.dsv'
+[12.957s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/hook/ament_prefix_path.sh'
+[12.959s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.960s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.167s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/puzzlebot/ros2_wsresc/src/bug_tangent_pkg'
+[14.168s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.169s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.200s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(puzzlebot_sim)
+[14.202s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim' for CMake module files
+[14.205s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/puzzlebot/ros2_wsresc/build/puzzlebot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/puzzlebot/ros2_ws/install/puzzlebot_ros:/home/puzzlebot/ros2_ws/install/puzzlebot_gazebo:/home/puzzlebot/ros2_ws/install/puzzlebot_challenge:/home/puzzlebot/ros2_packages_ws/install/localization:/home/puzzlebot/ros2_packages_ws/install/camera_viewer:/opt/ros/humble /usr/bin/cmake --install /home/puzzlebot/ros2_wsresc/build/puzzlebot_sim
+[14.207s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim' for CMake config files
+[14.208s] Level 1:colcon.colcon_core.shell:create_environment_hook('puzzlebot_sim', 'cmake_prefix_path')
+[14.209s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/hook/cmake_prefix_path.ps1'
+[14.210s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/hook/cmake_prefix_path.dsv'
+[14.212s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/hook/cmake_prefix_path.sh'
+[14.213s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/bin'
+[14.214s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/lib/pkgconfig/puzzlebot_sim.pc'
+[14.214s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/lib/python3.8/site-packages'
+[14.215s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/bin'
+[14.217s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.ps1'
+[14.218s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.dsv'
+[14.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.sh'
+[14.221s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.bash'
+[14.222s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.zsh'
+[14.223s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/colcon-core/packages/puzzlebot_sim)
+[14.304s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(puzzlebot_sim)
+[14.305s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim' for CMake module files
+[14.308s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim' for CMake config files
+[14.310s] Level 1:colcon.colcon_core.shell:create_environment_hook('puzzlebot_sim', 'cmake_prefix_path')
+[14.311s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/hook/cmake_prefix_path.ps1'
+[14.313s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/hook/cmake_prefix_path.dsv'
+[14.314s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/hook/cmake_prefix_path.sh'
+[14.316s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/bin'
+[14.316s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/lib/pkgconfig/puzzlebot_sim.pc'
+[14.317s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/lib/python3.8/site-packages'
+[14.318s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/bin'
+[14.319s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.ps1'
+[14.321s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.dsv'
+[14.323s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.sh'
+[14.325s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.bash'
+[14.326s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/puzzlebot_sim/package.zsh'
+[14.328s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/puzzlebot/ros2_wsresc/install/puzzlebot_sim/share/colcon-core/packages/puzzlebot_sim)
+[16.114s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg': AMENT_PREFIX_PATH=/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher:${AMENT_PREFIX_PATH} PYTHONPATH=/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/prefix_override:/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/python3.8/site-packages:/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher:/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/build --no-deps symlink_data
+[18.630s] Level 1:colcon.colcon_core.shell:create_environment_hook('bug_tangent_pkg', 'pythonpath_develop')
+[18.631s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/share/bug_tangent_pkg/hook/pythonpath_develop.ps1'
+[18.633s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg' returned '0': AMENT_PREFIX_PATH=/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher:${AMENT_PREFIX_PATH} PYTHONPATH=/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/prefix_override:/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/python3.8/site-packages:/home/puzzlebot/ros2_wsresc/build/a_star_map_publisher:/home/puzzlebot/ros2_wsresc/install/a_star_map_publisher/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated setup.py develop --editable --build-directory /home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/build --no-deps symlink_data
+[18.634s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/share/bug_tangent_pkg/hook/pythonpath_develop.dsv'
+[18.636s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/build/bug_tangent_pkg/share/bug_tangent_pkg/hook/pythonpath_develop.sh'
+[18.638s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg' for CMake module files
+[18.640s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg' for CMake config files
+[18.642s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib'
+[18.642s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/bin'
+[18.642s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/pkgconfig/bug_tangent_pkg.pc'
+[18.643s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/lib/python3.8/site-packages'
+[18.643s] Level 1:colcon.colcon_core.shell:create_environment_hook('bug_tangent_pkg', 'pythonpath')
+[18.644s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/hook/pythonpath.ps1'
+[18.646s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/hook/pythonpath.dsv'
+[18.647s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/hook/pythonpath.sh'
+[18.648s] Level 1:colcon.colcon_core.environment:checking '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/bin'
+[18.648s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bug_tangent_pkg)
+[18.650s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/package.ps1'
+[18.652s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/package.dsv'
+[18.654s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/package.sh'
+[18.655s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/package.bash'
+[18.656s] INFO:colcon.colcon_core.shell:Creating package script '/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/bug_tangent_pkg/package.zsh'
+[18.657s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/puzzlebot/ros2_wsresc/install/bug_tangent_pkg/share/colcon-core/packages/bug_tangent_pkg)
+[18.658s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[18.659s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[18.659s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[18.660s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[18.680s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[18.680s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[18.680s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[18.731s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[18.732s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/puzzlebot/ros2_wsresc/install/local_setup.ps1'
+[18.740s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/puzzlebot/ros2_wsresc/install/_local_setup_util_ps1.py'
+[18.746s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/puzzlebot/ros2_wsresc/install/setup.ps1'
+[18.754s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/puzzlebot/ros2_wsresc/install/local_setup.sh'
+[18.757s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/puzzlebot/ros2_wsresc/install/_local_setup_util_sh.py'
+[18.759s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/puzzlebot/ros2_wsresc/install/setup.sh'
+[18.767s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/puzzlebot/ros2_wsresc/install/local_setup.bash'
+[18.769s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/puzzlebot/ros2_wsresc/install/setup.bash'
+[18.777s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/puzzlebot/ros2_wsresc/install/local_setup.zsh'
+[18.779s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/puzzlebot/ros2_wsresc/install/setup.zsh'

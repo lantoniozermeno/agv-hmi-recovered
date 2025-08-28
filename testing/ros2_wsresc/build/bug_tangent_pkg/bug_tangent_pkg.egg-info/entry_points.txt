@@ -1,0 +1,4 @@
+[console_scripts]
+bug_tangent_node = bug_tangent_pkg.bug_tangent_node:main
+lidar_node = bug_tangent_pkg.lidar_node:main
+
