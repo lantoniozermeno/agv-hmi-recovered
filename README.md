@@ -1,7 +1,7 @@
 # AGV with HMI for Logistics (Recovered Snapshot)
 **Stack:** ROS2 Humble · Jetson Nano (edge) + Host PC · OpenCV · (ArUco) · Encoders · (optionally LiDAR)
 
-**What this is.** Recovered snapshot of my warehouse AGV with a web HMI. The final production codebase was lost; this repository documents the recovered modules and the split-compute architecture (Jetson = low-level/control, Host PC = heavier vision).
+Recovered snapshot of the warehouse AGV with a web HMI project. The final production codebase is inside the robot at the university; this repository documents the modules that I worked on which are the split-compute architecture (Jetson = low-level/control, Host PC = heavier vision).
 
 ## Status
 - **State:** Recovered snapshot (not final)
